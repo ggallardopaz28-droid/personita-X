@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html  lang="es-ES">
+<head id="Head"><meta content="text/html; charset=UTF-8" http-equiv="Content-Type" /><meta name="google-site-verification" content="8v5ro4WiCnFRPCWnaWMFgEps-UAdmOgI0d6ZmOqHzGU" /><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"><meta property="og:url"  content="https://www.mirringo.com.co/" /><meta property="og:image" /><script>_gaq.push(["_trackEvent", "Timing", "30 Secs Live on Page", "{{https://www.mirringo.com.co/}}"]);</script><!-- Facebook Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init", "1998413573608571");fbq("track", "PageView");</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1998413573608571&ev=PageView&noscript=1"/></noscript><!-- End Facebook Pixel Code --><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=AW-16847350422"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag("js", new Date());gtag("config", "AW-16847350422");</script>
+
+<script>
+(function () {
+    try {
+        // Helpers
+        function addClass(cc){ if(cc){ document.documentElement.classList.add('country-' + cc.toLowerCase()); } }
+        function setCookie(cc){
+        // 1 día, visible en todo el sitio
+        document.cookie = 'pais=' + encodeURIComponent(cc) + ';path=/;max-age=86400;SameSite=Lax';
+        }
+
+        // 1) ¿Ya hay cookie?
+        var m = document.cookie.match(/(?:^|;)\s*pais=([^;]+)/);
+        if (m && m[1]) { addClass(decodeURIComponent(m[1])); return; }
+
+        // 2) Intenta tu API local de DNN
+        var api = (location.origin || (location.protocol + '//' + location.host)) + '/API/GeoLigero/geo/pais';
+        fetch(api, { credentials: 'same-origin' })
+        .then(function(r){ if(!r.ok) throw r.status; return r.json(); })
+        .then(function(d){
+            if (d && d.countryCode){
+                setCookie(d.countryCode);
+                addClass(d.countryCode);
+
+                $('body, html').css('opacity', '0');
+                window.dispatchEvent(new Event('paisCookieCreada'));
+            }
+        })
+        .catch(function(err){
+            console.warn('No se pudo obtener la geolocalización desde la API local.', err);
+        });
+    } catch(e){ console.error(e); }
+})();
+</script><title>
+	¿Qué sabe un gato sobre sus dueños?
+</title><meta id="MetaDescription" name="description" content="Si&#32;te&#32;preguntas&#32;si&#32;tu&#32;gato&#32;te&#32;reconoce&#32;y&#32;sabe&#32;lo&#32;que&#32;sientes,&#32;entra&#32;aquí&#32;y&#32;lo&#32;sabrás" /><meta id="MetaKeywords" name="keywords" content="Mirringo,&#32;Ringo&#32;y&#32;Mirringo,&#32;Comida&#32;premium&#32;para&#32;gatos,&#32;Mirringo&#32;comida&#32;para&#32;gatos,&#32;marcas&#32;de&#32;comida&#32;para&#32;gatos,&#32;alimento&#32;para&#32;gatos,&#32;concentrado&#32;para&#32;gatos,&#32;que&#32;piensan&#32;los&#32;gatos&#32;de&#32;nosotros,&#32;relacion&#32;entre&#32;los&#32;gatos&#32;y&#32;sus&#32;dueños,&#32;que&#32;perciben&#32;los&#32;gatos&#32;en&#32;las&#32;personas,&#32;los&#32;gatos&#32;aman&#32;a&#32;sus&#32;dueños,&#32;los&#32;gatos&#32;reconocen&#32;a&#32;sus&#32;dueños" /><meta id="MetaRobots" name="robots" content="INDEX,&#32;FOLLOW" /><link href="/Resources/Shared/stylesheets/dnndefault/7.0.0/default.css?cdv=651" type="text/css" rel="stylesheet"/><link href="/Resources/Search/SearchSkinObjectPreview.css?cdv=651" type="text/css" rel="stylesheet"/><link href="/Portals/mirringo/containers/mirringo/container.css?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/6a1ac34c-91fe-405f-a8e7-e90946d613df?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/730e7647-1575-4a97-88ff-e2710f64aa79?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/32f0ee9d-e5f1-41a4-9858-eb9a9d7ca251?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/1d5a7847-1ee9-4ef4-865a-7037ff1cadd0?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/1eda507c-cecd-453f-a578-abbedf7b2546?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/6e784174-72f4-44fe-a4ed-b5662b509f4c?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/3d6e7419-eed8-41d4-b7d4-4b0d2f87f31c?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/bad05cfa-9181-40ce-b133-0361fa2ce6da?cdv=651" type="text/css" rel="stylesheet"/><link href="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/82712639-aa46-4652-ae52-722ab37bc435?cdv=651" type="text/css" rel="stylesheet"/><script src="/Resources/libraries/jQuery/03_07_01/jquery.js?cdv=651" type="text/javascript"></script><script src="/Resources/libraries/jQuery-Migrate/03_04_01/jquery-migrate.js?cdv=651" type="text/javascript"></script><script src="/Resources/libraries/jQuery-UI/01_13_03/jquery-ui.min.js?cdv=651" type="text/javascript"></script><link id="Bootstrap" rel="stylesheet" type="text/css" href="/Portals/_default/Skins/Grupobios/css/bootstrap.min.css" /><link id="fontawesome" rel="stylesheet" type="text/css" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" /><link id="StyleGolbal" rel="stylesheet" type="text/css" href="/Portals/_default/Skins/Grupobios/css/ax-style-global.css" /><link id="style" rel="stylesheet" type="text/css" href="/Portals/mirringo/Skins/Mirringo/css/ax-style-mirringo.css" /><meta property="og:title" content="¿Qué sabe un gato sobre sus dueños?">
+<meta property="og:site_name" content="Mirringo">
+<meta property="og:url" content="https://www.mirringo.com.co/actualidad-gatuna/-que-sabe-un-gato-sobre-sus-duenos">
+<meta property="og:description" content="Si te preguntas si tu gato te reconoce y sabe lo que sientes, entra aquí y lo sabrás">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.mirringo.com.co/Portals/mirringo/images/actualidad-gatuna/Que-sabe-un-gato-sobre-sus-due%C3%B1os/banner-interna-Que-sabe-un-gato-sobre-sus-duenos.jpg?ver=2023-09-14-141256-343">
+
+<!--Etiqueta Canonical 23-05-2022 --> 
+<link rel=canonical href=https://www.mirringo.com.co/actualidad-gatuna/-que-sabe-un-gato-sobre-sus-duenos />
+
+<!--Datos estructurados 18-08-2022 --> 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.mirringo.com.co/actualidad-gatuna/-que-sabe-un-gato-sobre-sus-duenos"
+  },
+  "headline": "¿Qué sabe un gato sobre sus dueños?",
+  "description": "Si te preguntas si tu gato te reconoce y sabe lo que sientes, entra aquí y lo sabrás",
+  "image": "https://www.mirringo.com.co/Portals/mirringo/images/actualidad-gatuna/Que-sabe-un-gato-sobre-sus-due%C3%B1os/banner-interna-Que-sabe-un-gato-sobre-sus-duenos.jpg?ver=2023-09-14-141256-343",  
+  "author": {
+    "@type": "Organization",
+    "name": "Mirringo",
+    "url": "https://www.mirringo.com.co/"
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "name": "",
+    "logo": {
+      "@type": "ImageObject",
+      "url": ""
+    }
+  },
+  "datePublished": "2019-05-13",
+  "dateModified": "2023-08-11"
+}
+</script><link rel='icon' href='/Portals/mirringo/favicon2.ico?ver=kFPxvL9mcD32yulPC6svQQ%3d%3d' type='image/x-icon' />
+    <script type="text/javascript">
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'eaSendGaEvents':false, 'pageVariant' : 'Default'});
+      w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-PG4ZJXQ');
+    </script>
+    <script async type='text/javascript' src='https://dnnapi.com/analytics/js/2038903.js'></script><meta name="viewport" content="width=device-width,&#32;initial-scale=1.0" /></head>
+<body id="Body">
+    <div class="modal-pruebas" style="position:fixed;display:flex;width:250px;height:50px;margin:auto;background:rgb(0 0 0 / 50%);align-items:center;justify-content:center;top:0;bottom:0;right:0;left:0;z-index:9999;pointer-events:none;opacity: 0;"><p style="margin: 0;color: #fff;">Este es el ambiente de Producción</p></div>
+    <form method="post" action="/actualidad-gatuna/-que-sabe-un-gato-sobre-sus-duenos" id="Form" enctype="multipart/form-data">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="A9+xme9u/Fo3AY2vx8ohlaKaXE3hVgjc0FYa0WuH9QB2ehc9Io6AHvuZLpA2qty3g48le5xe9M0kTmuGZwN2ojGhfnsgWLTPoCVpFdFJCQ9q+2b33y/pkIE0FY4bEhB/icFQYslXeTmfu/tM" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['Form'];
+if (!theForm) {
+    theForm = document.Form;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV3bw-ebSA5Ji70p2lN-2wmSQfLlw0mJYtVGYp6zL7wXvuuhhbM1&amp;t=638901356248157332" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+var __cultureInfo = {"name":"es-ES","numberFormat":{"CurrencyDecimalDigits":2,"CurrencyDecimalSeparator":",","IsReadOnly":false,"CurrencyGroupSizes":[3],"NumberGroupSizes":[3],"PercentGroupSizes":[3],"CurrencyGroupSeparator":".","CurrencySymbol":"€","NaNSymbol":"NaN","CurrencyNegativePattern":8,"NumberNegativePattern":1,"PercentPositivePattern":0,"PercentNegativePattern":0,"NegativeInfinitySymbol":"-∞","NegativeSign":"-","NumberDecimalDigits":2,"NumberDecimalSeparator":",","NumberGroupSeparator":".","CurrencyPositivePattern":3,"PositiveInfinitySymbol":"∞","PositiveSign":"+","PercentDecimalDigits":2,"PercentDecimalSeparator":",","PercentGroupSeparator":".","PercentSymbol":"%","PerMilleSymbol":"‰","NativeDigits":["0","1","2","3","4","5","6","7","8","9"],"DigitSubstitution":1},"dateTimeFormat":{"AMDesignator":"","Calendar":{"MinSupportedDateTime":"\/Date(-62135578800000)\/","MaxSupportedDateTime":"\/Date(253402300799999)\/","AlgorithmType":1,"CalendarType":1,"Eras":[1],"TwoDigitYearMax":2049,"IsReadOnly":false},"DateSeparator":"/","FirstDayOfWeek":1,"CalendarWeekRule":2,"FullDateTimePattern":"dddd, d\u0027 de \u0027MMMM\u0027 de \u0027yyyy H:mm:ss","LongDatePattern":"dddd, d\u0027 de \u0027MMMM\u0027 de \u0027yyyy","LongTimePattern":"H:mm:ss","MonthDayPattern":"d \u0027de\u0027 MMMM","PMDesignator":"","RFC1123Pattern":"ddd, dd MMM yyyy HH\u0027:\u0027mm\u0027:\u0027ss \u0027GMT\u0027","ShortDatePattern":"dd/MM/yyyy","ShortTimePattern":"H:mm","SortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd\u0027T\u0027HH\u0027:\u0027mm\u0027:\u0027ss","TimeSeparator":":","UniversalSortableDateTimePattern":"yyyy\u0027-\u0027MM\u0027-\u0027dd HH\u0027:\u0027mm\u0027:\u0027ss\u0027Z\u0027","YearMonthPattern":"MMMM\u0027 de \u0027yyyy","AbbreviatedDayNames":["do.","lu.","ma.","mi.","ju.","vi.","sá."],"ShortestDayNames":["D","L","M","X","J","V","S"],"DayNames":["domingo","lunes","martes","miércoles","jueves","viernes","sábado"],"AbbreviatedMonthNames":["ene.","feb.","mar.","abr.","may.","jun.","jul.","ago.","sep.","oct.","nov.","dic.",""],"MonthNames":["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre",""],"IsReadOnly":false,"NativeCalendarName":"calendario gregoriano","AbbreviatedMonthGenitiveNames":["ene.","feb.","mar.","abr.","may.","jun.","jul.","ago.","sep.","oct.","nov.","dic.",""],"MonthGenitiveNames":["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre",""]},"eras":[1,"d. C.",null,0]};//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=NJmAwtEo3IpB-xcFLzbUv5CemptqgKzdCoABSaQpBChJwEfto1t3PVuYsi9lwjfSAij0yMnrN0K7ltF-sdxXbsr29BOTvNrJus7sVSutwElWmpEI3MIqQnKebaa1bTV1Jx1VzQ2&amp;t=5c0e0825" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=dwY9oWetJoLZWndcCljqIyQhF1Za93VWIz-sKqQs7Sd5WRLlUUug4wyoCcaAxDNI8B-Govk-ZpfNnyVcJwTKlDp8Tqyv-n3xXJwmCQ5TqisQAbSp0IFIfsG3lxP19EUURW-xvQrNDe-Az7Dk0&amp;t=5c0e0825" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="M4H4vLlfkdRB4RzSuBp+ybxWtCmTXzqKpw4a8u/v6nWIHJo6FOALN3CHS/6MN/dIUrWDiaDroz1qBUqTq6tQ4vk3MS2WXEgjZ530PH5msttPWLT4fJA9yTgk2NSYGFBM3oOtnGcNWuz41ElCJjEIPtZAmN8=" />
+</div><script src="/js/dnn.js?cdv=651" type="text/javascript"></script><script src="/js/dnn.modalpopup.js?cdv=651" type="text/javascript"></script><script src="/js/dnncore.js?cdv=651" type="text/javascript"></script><script src="/DesktopModules/DNNCorp/StructuredContentVisualizer/ClientScripts/VisualizerList.js?cdv=651" type="text/javascript"></script><script src="/Resources/Search/SearchSkinObjectPreview.js?cdv=651" type="text/javascript"></script><script src="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/a5eab61e-19b6-48cb-a853-3b46ad72bc61?cdv=651" type="text/javascript"></script><script src="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/ccefb54e-a773-46da-9b57-c9f9b642804f?cdv=651" type="text/javascript"></script><script src="https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/3d4dc590-ab8a-418b-90cd-5279c18c2e10?cdv=651" type="text/javascript"></script><script src="/js/dnn.servicesframework.js?cdv=651" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ScriptManager', 'Form', [], [], [], 90, '');
+//]]>
+</script>
+
+        
+        
+        
+
+<!-- styles Globales default -->
+
+
+
+
+<!-- styles Mirringo -->
+
+
+
+<!--CDF(Javascript|/Portals/_default/Skins/Grupobios/js/bootstrap.min.js?cdv=651|DnnFormBottomProvider|100)-->
+<!--CDF(Javascript|/Portals/_default/Skins/Grupobios/js/fontawesome-all.js?cdv=651|DnnFormBottomProvider|100)-->
+<script type="text/javascript" src="/Portals/mirringo/Skins/Mirringo/js/ax-scripts.js"></script>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG4ZJXQ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Twitter universal website tag code -->
+<script>
+    !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+    },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='//static.ads-twitter.com/uwt.js',
+    a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+    // Insert Twitter Pixel ID and Standard Event data below
+    twq('init','o6aox');
+    twq('track','PageView');
+</script>
+<!-- End Twitter universal website tag code -->
+
+
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1607893179687206');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1607893179687206&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+<div class="insidepage lista_articulos detalle_articulos detalle_articulos_nueva">
+    <header>
+    <div class="top-bar py-4 py-sm-5">
+        <div class="ax-cookies">
+            <div id="dnn_cookies" class="col-md-12&#32;text-center&#32;ax-MesajeCookies&#32;DNNEmptyPane"></div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-7 col-sm-6 col-md-4 col-lg-3 col-xl-3 ax_logo">
+                    <a class="logo-color" title="Mirringo" href="https://www.mirringo.com.co/"><img id="dnn_dnnLOGO_imgLogo" class="navbar-brand" src="/Portals/Mirringo/logo-blanco.png" alt="Mirringo"></a>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 offset-md-2 col-lg-6 offset-lg-3 col-xl-8 offset-xl-1 top-bar__right">
+                    <div class="ax_menuSuperior">
+                        <div class="container">
+                            <div class="row">
+                                <nav class="col-md-12 col-lg-12 navbar navbar-expand-lg ax-nav">
+                                    <div class="navbar-collapse collapse" id="navbars">
+                                        <div id="dnn_menu_principal"><div class="DnnModule&#32;DnnModule-DDRMenu&#32;DnnModule-20211"><a name="20211"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr20211_ContentPane"><!-- Start_Module_20211 --><div id="dnn_ctr20211_ModuleContent" class="DNNModuleContent&#32;ModDDRMenuC">
+	<ul id="ax_nav_list" class="navbar-nav mr-auto ax_nav_list">
+
+	<li id="item-id-2043" class=" ax-nav-item ax_nav_list-item ">
+	
+		<a class="ax-nav-link " href="https://www.mirringo.com.co/acerca-de-mirringo" target="">Acerca de Mirringo</a>
+	
+	</li>
+
+	<li id="item-id-2163" class=" ax-nav-item ax_nav_list-item ">
+	
+		<a class="ax-nav-link " href="https://www.mirringo.com.co/nuestros-productos" target="">Nuestros Productos</a>
+	
+        <div class="levels">
+            <ul class="dropdown-menu sub-menu collapse">
+                
+	<li class="sub-item ">
+	
+	        <a class="a-sub-item" href="https://www.mirringo.com.co/nuestros-productos/gaticos" target="">Gaticos</a>
+        
+	</li>
+
+	<li class="sub-item ">
+	
+	        <a class="a-sub-item" href="https://www.mirringo.com.co/nuestros-productos/original" target="">Original</a>
+        
+	</li>
+
+	<li class="sub-item ">
+	
+	        <a class="a-sub-item" href="https://www.mirringo.com.co/nuestros-productos/-pro" target="">+ pro</a>
+        
+	</li>
+
+	<li class="sub-item ">
+	
+	        <a class="a-sub-item" href="https://www.mirringo.com.co/nuestros-productos/arena" target="">Arena</a>
+        
+	</li>
+
+            </ul>
+        </div>
+	
+	</li>
+
+	<li id="item-id-221" class=" ax-nav-item ax_nav_list-item ">
+	
+		<a class="ax-nav-link " href="https://www.mirringo.com.co/donde-comprar-productos-mirringo" target="">Dónde Comprar</a>
+	
+	</li>
+
+	<li id="item-id-2164" class=" ax-nav-item ax_nav_list-item ">
+	
+		<a class="ax-nav-link " href="https://www.mirringo.com.co/actualidad-gatuna" target="">Actualidad Gatuna</a>
+	
+	</li>
+
+	<li id="item-id-3467" class=" ax-nav-item ax_nav_list-item ">
+	
+		<a class="ax-nav-link " href="https://www.mirringo.com.co/gatologia" target="">Revista Gatología </a>
+	
+	</li>
+
+	<li id="item-id-5553" class=" ax-nav-item ax_nav_list-item ">
+	
+		<a class="ax-nav-link " href="https://www.mirringo.com.co/efecto-mirringo" target="">Efecto Mirringo</a>
+	
+	</li>
+
+</ul>
+
+
+
+
+
+<script>
+$('#item-id-2163').mouseover(function(){
+        if ( $(".sub-menu").hasClass("collapse")) {
+            $('.sub-menu').addClass('collapse show');
+       }
+    });
+
+$('#item-id-2163').mouseout(function(){
+        if ( $(".sub-menu").hasClass("collapse show")) {
+            $('.sub-menu').removeClass('show');
+       }
+    });
+
+</script>
+</div><!-- End_Module_20211 --></div>
+</div></div></div>
+                                    </div>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ax_buscador" class="ax_buscador">
+                        <span id="dnn_dnnSearch_ClassicSearch">
+    
+    
+    <span class="searchInputContainer" data-moreresults="Ver más resultados" data-noresult="No se han encontrado resultados">
+        <input name="dnn$dnnSearch$txtSearch" type="text" maxlength="255" size="20" id="dnn_dnnSearch_txtSearch" class="NormalTextBox" aria-label="Search" autocomplete="off" placeholder="Buscar..." />
+        <a class="dnnSearchBoxClearText" title="Limpiar texto de búsqueda"></a>
+    </span>
+    <a id="dnn_dnnSearch_cmdSearch" class="ax-search-button" href="javascript:__doPostBack(&#39;dnn$dnnSearch$cmdSearch&#39;,&#39;&#39;)"> </a>
+</span>
+
+
+<script type="text/javascript">
+    $(function() {
+        if (typeof dnn != "undefined" && typeof dnn.searchSkinObject != "undefined") {
+            var searchSkinObject = new dnn.searchSkinObject({
+                delayTriggerAutoSearch : 400,
+                minCharRequiredTriggerAutoSearch : 2,
+                searchType: 'S',
+                enableWildSearch: true,
+                cultureCode: 'es-ES',
+                portalId: -1
+                }
+            );
+            searchSkinObject.init();
+            
+            
+            // attach classic search
+            var siteBtn = $('#dnn_dnnSearch_SiteRadioButton');
+            var webBtn = $('#dnn_dnnSearch_WebRadioButton');
+            var clickHandler = function() {
+                if (siteBtn.is(':checked')) searchSkinObject.settings.searchType = 'S';
+                else searchSkinObject.settings.searchType = 'W';
+            };
+            siteBtn.on('change', clickHandler);
+            webBtn.on('change', clickHandler);
+            
+            
+        }
+    });
+</script>
+
+                    </div>
+                </div>
+                <div class="navbar-header d-block d-md-block d-lg-none">
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbars" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="fas fa-bars"></span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <div class="ax-breadcrumb" style="padding-top: 10rem;">
+        <div class="container">
+            <div>
+    <div class="ax-breadcrumb__content">
+        <a href="/" class="ax-breadcrumbLink">Home</a>&nbsp;>
+        <span id="dnn_dnnBreadcrumb_lblBreadCrumb" itemprop="breadcrumb" itemscope="" itemtype="https://schema.org/breadcrumb"><span itemscope itemtype="http://schema.org/BreadcrumbList"><span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a href="https://www.mirringo.com.co/actualidad-gatuna" class="ax-breadcrumbLink" itemprop="item"><span itemprop="name">Actualidad Gatuna</span></a><meta itemprop="position" content="1" /></span> > <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a href="https://www.mirringo.com.co/actualidad-gatuna/-que-sabe-un-gato-sobre-sus-duenos" class="ax-breadcrumbLink" itemprop="item"><span itemprop="name">¿Qué sabe un gato sobre sus dueños?</span></a><meta itemprop="position" content="2" /></span></span></span>
+    </div>
+</div>
+
+        </div>
+    </div>
+
+    <section class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <main id="dnn_interna_articulo" class="ax-interna-articulo"><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-29097&#32;DnnVersionableControl"><a name="29097"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr29097_ContentPane"><!-- Start_Module_29097 --><div id="dnn_ctr29097_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr29097_View_ScopeWrapper" data-mid="29097" data-vid="7c799d20-29b9-4a76-9c7c-21f3869a2669" data-dnn-content-items="{&quot;vi&quot;:&quot;7c799d20-29b9-4a76-9c7c-21f3869a2669&quot;,&quot;ci&quot;:[&quot;e4c51e9d-55d8-4704-a09a-38e182741f21&quot;]}"><div class="interna-articulo" data-viz="Interna Artículo"><div class="interna-articulo_item Actualidad">    <div class="interna-articulo_intro">        <img class="interna-articulo_img"src="https://www.mirringo.com.co/Portals/mirringo/images/actualidad-gatuna/Que-sabe-un-gato-sobre-sus-due&#241;os/banner-interna-Que-sabe-un-gato-sobre-sus-duenos.jpg?ver=2023-09-14-141256-343" alt="Que saben los gatos sobre sus due&#241;os " title="Que saben los gatos sobre sus due&#241;os " />                        <h1 class="interna-articulo_title">&#191;Qu&#233; sabe un gato sobre sus due&#241;os?</h1>         <div class="interna-articulo_des"></div>    </div>                 <div class="contenedor-indice">                <h2>Índice del contenido</h2>              <ol>                                                      <li><a href="#Los-gatos-y-sus-instintos-unicos" class="enlace-ancla">1. Los gatos y sus instintos &#250;nicos</a></li>                                                                                          <li><a href="#Mi-gato-sabe-que-lo-amo-la-reciprocidad-del-afecto" class="enlace-ancla">2. Mi gato sabe que lo amo: la reciprocidad del afecto</a></li>                                                                                          <li><a href="#La-sutil-comunicacion-entre-gatos-y-humanos" class="enlace-ancla">3. La sutil comunicaci&#243;n entre gatos y humanos</a></li>                                                                                                                                                                                                                                                                  </ol>            </div>                      <div class="interna-articulo_contenido">        <div class="row align-items-start">            <div class="col-12 col-lg-9">                                                <div class="interna-articulo_info">                    <div class="row">                                                    <div class="col-12"><p><span>Si tienes un gato, al menos una vez te has preguntado qué sabe y qué siente por ti ¿verdad?&nbsp;</span></p><p style="background-image: none;" rel="margin-bottom: 15px; font-size: 14px; line-height: 1.6em; border: none; background-image: none; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; box-shadow: none;"><span></span><span>Las demostraciones de afecto de los felinos muchas veces no son tan claras ni tan eufóricas, incluso algunas son&nbsp;</span>extrañas<span>, pero sin duda&nbsp;<strong>algo sienten</strong>&nbsp;por quien lo cuida, lo ama y lo mima constantemente. En este artículo descubrirás que los mirringos sí nos entienden, a su manera especial, y saben lo que sentimos.</span></p><h2 id="Los-gatos-y-sus-instintos-unicos"> Los gatos y sus instintos únicos </h2><p><span>Desde temprana edad los felinos desarrollan una serie de instintos y habilidades sorprendentes que les permiten:</span></p></div>                                            </div>                    <div class="row align-items-center">                                                    <div class="col-12 col-md-6"><ul>	<li><span>Percibir sutilezas en su entorno y </span><strong>establecer vínculos</strong><span> con las personas que los rodean.</span></li>	<li><span>Tener la</span><span> capacidad de <strong>interpretar el lenguaje corporal</strong> y los <strong>tonos de voz</strong>, por lo que pueden captar nuestras emociones y estado de ánimo.</span></li>	<li><span>Ser expertos</span><span> en <strong>detectar y responder</strong> a las señales no verbales que les enviamos.</span></li></ul><p><span>Por eso, no es extraño que los gatos se acurruquen y ronroneen mientras los acarician, o que se acerquen a acompañar cuando su tenedor está triste y más lo necesita. Siempre están atentos a nuestras expresiones faciales y a nuestras acciones, y son capaces de identificar cuando estamos felices, tristes o preocupados.</span></p></div>                                                                            <div class="col-12 col-md-6"><p><img src="https://www.mirringo.com.co/Portals/mirringo/images/actualidad-gatuna/Que-sabe-un-gato-sobre-sus-dueños/interior-3-Que-sabe-un-gato-sobre-sus-duenos.jpg?ver=2023-09-14-141256-297" alt="Gato escondido viendo a su dueño" title="que perciben los gatos en las personas " style="max-width: 100%;"><span id="selection-marker-1" class="redactor-selection-marker"></span></p></div>                                            </div>                    <div class="row align-items-center">                                                    <div class="col-12 col-md-6"><p><br></p><p><img src="https://www.mirringo.com.co/Portals/mirringo/images/actualidad-gatuna/Que-sabe-un-gato-sobre-sus-dueños/interior-1-Que-sabe-un-gato-sobre-sus-duenos.jpg?ver=2023-09-14-141256-297" alt="afecto entre gato y su dueño" title="los gatos aman a sus dueños" style="max-width: 100%;"></p></div>                                                                            <div class="col-12 col-md-6"><h2 id="Mi-gato-sabe-que-lo-amo-la-reciprocidad-del-afecto"> Mi gato sabe que lo amo: la reciprocidad del afecto </h2><p><span><strong>¿Has tenido la sensación de que tu mirringo comprende tus sentimientos?</strong>&nbsp;</span></p><p>¡Pues sí que lo hace! Los gatos son muy perceptivos y pueden captar fácilmente nuestras emociones.</p><p>Cuando les demuestras amor y cuidado, ellos son capaces de reconocerlo y devolverlo de diversas formas; como suaves lamidas, frotarse contra nuestras piernas o traernos <a href="https://www.mirringo.com.co/actualidad-gatuna/por-que-mi-gato-me-lleva-animales-muertos">pequeños regalos</a> como muestra de aprecio. Todas estas son señales de que él te considera parte de su familia y que realmente sabe que lo amas.</p><p></p></div>                                            </div>                    <div class="row align-items-center">                                                    <div class="col-12 col-md-6"><h2 id="La-sutil-comunicacion-entre-gatos-y-humanos"> La sutil comunicación entre gatos y humanos </h2><p><span>Aunque no podamos hablar el mismo idioma, los felinos han desarrollado una forma única de comunicarse con nosotros. A través de varias <a href="https://www.mirringo.com.co/actualidad-gatuna/tipos-de-maullidos-en-gatos">combinaciones de vocalizaciones,</a> movimientos corporales y expresiones faciales logran transmitirnos sus necesidades y emociones, tanto que a veces sentimos que responden a lo que les decimos.&nbsp;</span></p><p>También son muy sensibles a nuestras rutinas y hábitos. Siempre están atentos a nuestras acciones y horarios, y pueden adaptarse a ellos.</p><p></p></div>                                                                            <div class="col-12 col-md-6"><p><img src="https://www.mirringo.com.co/Portals/mirringo/images/actualidad-gatuna/Que-sabe-un-gato-sobre-sus-dueños/interior-2-Que-sabe-un-gato-sobre-sus-duenos.jpg?ver=2023-09-14-141256-297" alt="gato espiando" title="que piensan los gatos de nosotros" style="max-width: 100%;"></p></div>                                            </div>                    <div class="row">                                                    <div class="col-12"><p><span>Los gatos son tan extraordinarios que pueden captar nuestras emociones, reconocer el amor y el cuidado que les brindamos y establecer una comunicación sutil pero significativa con nosotros.&nbsp;</span></p><p>Si tienes un mirringo, no dudes en <strong>demostrarle tu afecto</strong> y prestar atención a las <strong>señales</strong> que él te envía, después de todo, la conexión entre gatos y humanos no siempre es la misma, así que celebra y cultiva la que tú tengas con tu compañero.&nbsp;</p><p>¡Sigue nuestras actualizaciones y aprende más de tu mirringo!</p><p><br></p></div>                                            </div>                    <div class="row align-items-center">                                                                    </div>                    <div class="row align-items-center">                                                                    </div>                    <div class="row align-items-center">                                                                    </div>                    <div class="row">                                            </div>                                    </div>            </div>            <div class="col-12 col-lg-3 interna-articulo_rel">                                    <div class="interna-articulo_redes titulos text-center">                        <h2>Sigamos<span> conectados</span></h2>                        <p>En nuestras redes sociales puedes encontrar más información sobre nutrición y tips para el cuidado de tu mascota. Síguenos y comparte con tu amigo de cuatro patas momentos en nuestra familia Mirringo.</p>                        <div class="ax-sigamos__redes">                            <ul>                                <li><a href="https://www.instagram.com/efectomirringo/" target="_blank"><span>Instagram</span></a></li>                                <li><a href="https://www.facebook.com/EfectoMirringo/" target="_blank"><span>Facebook</span></a></li>                                <li><a href="https://twitter.com/efectomirringo" target="_blank"><span>Twitter</span></a></li>                                <li><a href="https://www.youtube.com/channel/UCpCM8w_vRU9sz4q2fqDwfIA" target="_blank"><span>Youtube</span></a></li>                            </ul>                        </div>                    </div>                            </div>        </div>    </div></div></div></div>
+</div><!-- End_Module_29097 --></div>
+</div></div></main>
+                <aside id="dnn_relacionados" class="ax-sidebar"><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-29098&#32;DnnVersionableControl"><a name="29098"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr29098_ContentPane"><!-- Start_Module_29098 --><div id="dnn_ctr29098_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr29098_View_ScopeWrapper" data-mid="29098" data-vid="bbcadb52-25aa-4a03-9ac2-d3281f2913ff" data-dnn-content-items="{&quot;vi&quot;:&quot;bbcadb52-25aa-4a03-9ac2-d3281f2913ff&quot;,&quot;ci&quot;:[&quot;c7b98cf4-d962-499d-b766-5fc2c172b89a&quot;,&quot;f5477fc7-b724-4021-93bc-127d27c7308e&quot;]}"><div class="articulos-relacionados" data-viz="Artículos relacionados">    <div class="articulos-relacionados_header titulos text-center">        <h2>Otros<span> artículos</span></h2>    </div>    <div class="articulos-relacionados_list"><div class="articulos-relacionados_item Actualidad">    <a href="https://www.mirringo.com.co/para-gatos-reales-mirringo" class="articulos-relacionados_link">        <div class="articulos-relacionados_img">            <img src="https://www.mirringo.com.co/Portals/mirringo/articulos-mirringo-panama/para-gatos-reales-mirringo/banner-interna.jpg?ver=2023-02-22-104859-107" alt="Mirringo y los gatos reales" title="Mirringo y los gatos reales" />        </div>        <p class="articulos-relacionados_title">Para gatos reales, Mirringo</p>        <p class="articulos-relacionados_link_button">Leer ahora</p>    </a></div><div class="articulos-relacionados_item Salud">    <a href="https://www.mirringo.com.co/actualidad-gatuna/conoce-las-curiosidades-del-cuerpo-del-gato" class="articulos-relacionados_link">        <div class="articulos-relacionados_img">            <img src="https://www.mirringo.com.co/Portals/mirringo/articulos-mirringo-panama/conoce-las-curiosidades-del-cuerpo-del-gato/banner-interna-5curiosidades.jpg?ver=2023-02-24-211556-497" alt="curiosidades del cuerpo del gato" title="Gato dentro de mueble" />        </div>        <p class="articulos-relacionados_title">Conoce las curiosidades del cuerpo del gato</p>        <p class="articulos-relacionados_link_button">Leer ahora</p>    </a></div>    </div></div></div>
+</div><!-- End_Module_29098 --></div>
+</div></div><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-30330&#32;DnnVersionableControl"><a name="30330"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr30330_ContentPane"><!-- Start_Module_30330 --><div id="dnn_ctr30330_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr30330_View_ScopeWrapper" data-mid="30330" data-vid="5b6f1af5-0430-4cd0-84bb-f82218c969f8" data-dnn-content-items="{&quot;vi&quot;:&quot;5b6f1af5-0430-4cd0-84bb-f82218c969f8&quot;,&quot;ci&quot;:[&quot;e2d7c27f-918d-4f79-8cf4-83c875391a73&quot;]}"><!--autopauta mizooco lateralhttps://www.mizooco.com/collections/mirringo?utm_source=Autopauta&amp;utm_medium=Sitio-web&amp;utm_campaign=mizooco&amp;utm_content=MIRRINGO<img src="https://www.mirringo.com.co/Portals/mirringo/images/autopauta-Mirringo-Mobile.jpg?ver=2024-08-29-163314-647" alt="autopauta-Mirringo-Mobile.jpg" />Lateral --><div id="popup" class="popup Lateral">        <div class="contenedor-boton">            <button id="cerrarPopup" class="cerrar-popup">X</button>        </div>        <a href="https://www.mizooco.com/collections/mirringo?utm_source=Autopauta&amp;utm_medium=Sitio-web&amp;utm_campaign=mizooco&amp;utm_content=MIRRINGO" target="_blank">        <div id="contenedor_imagen" class="">          <img class="img-mizooco" src="https://www.mirringo.com.co/Portals/mirringo/images/autopauta-Mirringo-Mobile.jpg?ver=2024-08-29-163314-647" alt="" title="">        </div>        </a></div></div>
+</div><!-- End_Module_30330 --></div>
+</div></div></aside>
+                <div id="dnn_ContentPane"><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-24347&#32;DnnVersionableControl"><a name="24347"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr24347_ContentPane"><!-- Start_Module_24347 --><div id="dnn_ctr24347_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr24347_View_ScopeWrapper" data-mid="24347" data-vid="cf9fb5d6-b3a2-4838-8da9-0581cb9316f1" data-dnn-content-items="{&quot;vi&quot;:&quot;cf9fb5d6-b3a2-4838-8da9-0581cb9316f1&quot;,&quot;ci&quot;:[&quot;22344e34-3646-417b-af9b-7a3b9579de9f&quot;]}"><div id="contSticky_calculadora" onMouseOver="mostrar_modal()" onMouseOut="ocultar_modal()"><a id="enlaceCalculadora" href="https://www.mirringo.com.co/calculadora">     <img class="rotator__image" src="https://www.mirringo.com.co/Portals/mirringo/images/Calculadora/ico-calculadora-IMG2.png?ver=2023-03-02-131757-357" alt="Calculadora Mirringo" title="Calculadora Mirringo">    </a><div id="modal_calculadora" ><div class="btnclose" onClick="ocultar_modal()">X</div><p class="descripcion_modal"><p class="descripcion">¡Ey, tú! recuerda que para gatos reales, porciones reales. Haz <a class="link_modal" href="https://www.mirringo.com.co/calculadora">clic aquí</a> y podrás calcular <strong>la porción de alimento ideal para tu Mirringo </strong>de acuerdo a su estilo de vida y condición física.</p></p></div></div></div>
+</div><!-- End_Module_24347 --></div>
+</div></div><div class="DnnModule&#32;DnnModule-Cookes&#32;DnnModule-29034"><a name="29034"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr29034_ContentPane"><!-- Start_Module_29034 --><div id="dnn_ctr29034_ModuleContent" class="DNNModuleContent&#32;ModCookesC">
+	<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script src="DesktopModules/GrupoBIOS/Cookies/geolocalizacion.js"></script>
+  </body>
+</html>
+
+</div><!-- End_Module_29034 --></div>
+</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-7">
+                <div id="dnn_logo_left"><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-19043&#32;DnnVersionableControl"><a name="19043"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr19043_ContentPane"><!-- Start_Module_19043 --><div id="dnn_ctr19043_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr19043_View_ScopeWrapper" data-mid="19043" data-vid="68a0a9b8-ee31-4456-a3ae-2db08536fc5c" data-dnn-content-items="{&quot;vi&quot;:&quot;68a0a9b8-ee31-4456-a3ae-2db08536fc5c&quot;,&quot;ci&quot;:[&quot;72883ee7-ed43-44f9-9c1e-6693f87471d9&quot;,&quot;5bb8929d-4a79-4174-a196-387f69755970&quot;,&quot;666f086b-61a4-495f-a5d7-683bfd26408a&quot;]}"><div data-viz="Logos-footer">    <div class="footer_logos">        <div class="container">            <div class="row align-items-center"><div class="col-md-4 footer_space">     <a href="https://www.grupobios.co/" target="_blank" class="footer_logos__link">         <img class="footer_logos__image" src="https://www.mirringo.com.co/Portals/mirringo/images/logo-bios.n.png?ver=2024-06-04-182238-667" alt="Grupo Bios" title="Grupo Bios">     </a> </div><div class="col-md-4 footer_space">     <a href="/" target="_blank" class="footer_logos__link">         <img class="footer_logos__image" src="https://www.mirringo.com.co/Portals/mirringo/images/logo-miringon.png?ver=2024-06-04-182252-933" alt="Mirringo" title="Mirringo">     </a> </div><div class="col-md-4 footer_space">     <a href="https://www.ringo.com.co/" target="_blank" class="footer_logos__link">         <img class="footer_logos__image" src="https://www.mirringo.com.co/Portals/mirringo/images/logo-ringon2.png?ver=2024-06-04-182308-777" alt="Ringo" title="Ringo">     </a> </div>            </div>        </div>    </div></div></div>
+</div><!-- End_Module_19043 --></div>
+</div></div><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-19044&#32;DnnVersionableControl"><a name="19044"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr19044_ContentPane"><!-- Start_Module_19044 --><div id="dnn_ctr19044_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr19044_View_ScopeWrapper" data-mid="19044" data-vid="ac1b0241-8959-4f3a-bccd-d88486ff8f01" data-dnn-content-items="{&quot;vi&quot;:&quot;ac1b0241-8959-4f3a-bccd-d88486ff8f01&quot;,&quot;ci&quot;:[&quot;6a9562d8-1bb0-446f-a408-74bbe81391ef&quot;,&quot;0203f006-b86c-47ba-8d88-c5ef58c9876b&quot;,&quot;dd15bc9f-ce25-4f6b-8ab7-024c93ebb24a&quot;,&quot;893a05c0-6474-4c91-b9a9-f5b247e32c5d&quot;,&quot;fcccd36e-a773-4c19-b3e8-a10f3c6d1652&quot;]}"><div data-viz="Links-footer" class="Links-footer">    <div class="container">        <div class="row"><div class="col-md-4 footer__links_column">    <div class="footer__links">        <a href="/mapa-del-sitio" target="_self" class="footer__links_url ">            Mapa del sitio.        </a>    </div></div><div class="col-md-4 footer__links_column">    <div class="footer__links">        <a href="/aviso-de-privacidad" target="_self" class="footer__links_url ">            Aviso de privacidad.        </a>    </div></div><div class="col-md-4 footer__links_column">    <div class="footer__links">        <a href="/politica-y-tratamiento-de-datos" target="_self" class="footer__links_url ">            Pol&#237;tica y tratamiento de datos.        </a>    </div></div><div class="col-md-4 footer__links_column">    <div class="footer__links">        <a href="/terminos-y-condiciones" target="_self" class="footer__links_url ">            T&#233;rminos y condiciones        </a>    </div></div><div class="col-md-4 footer__links_column">    <div class="footer__links">        <a href="https://gestorproveedores.grupobios.co:750/signin/supplier" target="_blank" class="footer__links_url ">            Gestor de proveedores        </a>    </div></div>        </div>    </div></div></div>
+</div><!-- End_Module_19044 --></div>
+</div></div><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-19068&#32;DnnVersionableControl"><a name="19068"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr19068_ContentPane"><!-- Start_Module_19068 --><div id="dnn_ctr19068_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr19068_View_ScopeWrapper" data-mid="19068" data-vid="183d90a9-d5ef-4960-a47e-4a0655f3c3b2" data-dnn-content-items="{&quot;vi&quot;:&quot;183d90a9-d5ef-4960-a47e-4a0655f3c3b2&quot;,&quot;ci&quot;:[&quot;a38dce06-c6b8-4e82-904e-451d7cef1121&quot;,&quot;574f6626-79a8-44e6-93be-44b32328fe6d&quot;]}"><div data-viz="Enlace-contáctanos">    <div class="container">        <div class="row"><div class="col-md-6">    <div class="contact__link">        <a href="/contacto" class="contact__link_url" target="_blank">&#191;Necesitas ayuda? Cont&#225;ctanos</a>    </div></div><div class="col-md-6">    <div class="contact__link">        <a href="https://reporte.lineatransparencia.co/grupobios" class="contact__link_url" target="_blank">L&#237;nea de transparencia</a>    </div></div>        </div>    </div></div></div>
+</div><!-- End_Module_19068 --></div>
+</div></div></div>
+            </div>
+            <div class="col-md-5">
+                <div id="dnn_logo_right"><div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-19042&#32;DnnVersionableControl"><a name="19042"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr19042_ContentPane"><!-- Start_Module_19042 --><div id="dnn_ctr19042_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr19042_View_ScopeWrapper" data-mid="19042" data-vid="2b8b6cc0-f89b-44ee-b3f0-2ffe56e422a7" data-dnn-content-items="{&quot;vi&quot;:&quot;2b8b6cc0-f89b-44ee-b3f0-2ffe56e422a7&quot;,&quot;ci&quot;:[&quot;907f4b8a-c750-4a81-bd7b-15d036348ce9&quot;,&quot;077fcf6e-6f3a-40d7-9ebd-99f51228c226&quot;]}"><div data-viz="Información-de-contacto-footer">    <div class="footer_contact">        <div class="footer_data"><p>Carrera 48 # 27 A S - 89</p><p>Medell&#237;n, Colombia</p><p></p><p></p><p>L&#237;neas de atenci&#243;n nacional de Servicio al Cliente</p><p>01 8000 517 040</p><p>Celular: 320 3045842</p><p>servicioalcliente@mizooco.co</p>        </div>    </div></div></div>
+</div><!-- End_Module_19042 --></div>
+</div></div></div>
+                <div id="dnn_footer_social"><div>
+            </div>
+        <div class="DnnModule&#32;DnnModule-Visualizer&#32;DnnModule-19041&#32;DnnVersionableControl"><a name="19041"></a>
+<div class="MirringoContainer noTitle">
+	<div id="dnn_ctr19041_ContentPane"><!-- Start_Module_19041 --><div id="dnn_ctr19041_ModuleContent" class="DNNModuleContent&#32;ModVisualizerC">
+	<div id="dnn_ctr19041_View_ScopeWrapper" data-mid="19041" data-vid="d6c01708-fc32-4f93-9a62-c9f9a7f6d17a" data-dnn-content-items="{&quot;vi&quot;:&quot;d6c01708-fc32-4f93-9a62-c9f9a7f6d17a&quot;,&quot;ci&quot;:[&quot;d0b5c718-6d3c-4901-84e0-046f0a4b42fc&quot;,&quot;f9970739-65f7-45ad-901b-ca7fb27c538e&quot;,&quot;8dc4545b-47bc-40b9-97fa-c5d93ca78a4d&quot;,&quot;5264d495-ab48-4c76-911a-4ce0b6e910f2&quot;,&quot;cae17f5a-e6f3-4f10-bc55-b898a13a9f7d&quot;,&quot;894a34da-59b1-4b6f-a7fa-1ace57402193&quot;]}"><div data-viz="Redes-sociales-footer">    <div class="footer_social">        <ul><li class="footer_social__fb">    <a href="https://www.facebook.com/EfectoMirringo/" target="_blank">        <img src="https://www.mirringo.com.co/Portals/mirringo/images/fb-new.png?ver=tzafZekcCWFq8UFIO9bhPw%3d%3d" alt="Facebook" title="Facebook" />    </a></li><li class="footer_social__fb">    <a href="https://open.spotify.com/artist/04vpOS9OfMEimqz9WXKkVP" target="_blank">        <img src="https://www.mirringo.com.co/Portals/mirringo/images/spt-new.png?ver=vxHuM0NY8MxXcSS0YemCPA%3d%3d" alt="Spotify" title="Spotify" />    </a></li><li class="footer_social__fb">    <a href="https://www.youtube.com/channel/UCpCM8w_vRU9sz4q2fqDwfIA" target="_blank">        <img src="https://www.mirringo.com.co/Portals/mirringo/images/yt-new.png?ver=TwkJkyfBMVFgZh3BS-NgYA%3d%3d" alt="Youtube" title="Youtube" />    </a></li><li class="footer_social__fb">    <a href="https://x.com/efectomirringo" target="_blank">        <img src="https://www.mirringo.com.co/Portals/mirringo/images/x-new.png?ver=kbn61oKFu6sy1WI13cPYaw%3d%3d" alt="Twitter" title="Twitter" />    </a></li><li class="footer_social__fb">    <a href="https://www.instagram.com/efectomirringo/" target="_blank">        <img src="https://www.mirringo.com.co/Portals/mirringo/images/inst-new.png?ver=zE643suwG7I_xUvyoh0dOQ%3d%3d" alt="Instagram" title="Instagram" />    </a></li><li class="footer_social__fb">    <a href="https://www.tiktok.com/@efecto_mirringo?_t=ZS-8wbT5E3HJwI&amp;_r=1" target="_blank">        <img src="https://www.mirringo.com.co/Portals/mirringo/images/tickto-}f.png?ver=wc4dM2vrxDsvFyiGUN8-fA%3d%3d" alt="ticktock" title="ticktock" />    </a></li>        </ul>    </div></div></div>
+</div><!-- End_Module_19041 --></div>
+</div></div></div>
+    </div>
+</footer>
+
+<div class="rights">
+    <div class="rights_content">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <div class="ax-location">
+                    <a href="javascript:void(0);" class="ax-location_button"  title="Selecciona tu ubicación">
+                        <svg viewBox="0 0 24 24" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M4.5 9.001a7.5 7.5 0 1115 0c0 1.205-.385 2.576-.934 3.928-.555 1.364-1.302 2.767-2.08 4.055a39.918 39.918 0 01-2.307 3.405c-.688.905-1.316 1.632-1.711 1.947a.75.75 0 01-.936 0c-.395-.315-1.023-1.042-1.711-1.947a39.916 39.916 0 01-2.306-3.405c-.78-1.288-1.526-2.691-2.08-4.056-.55-1.351-.935-2.722-.935-3.927zM12 12.25a3.25 3.25 0 100-6.5 3.25 3.25 0 000 6.5z" clip-rule="evenodd"></path></svg>
+                        <span class="ax-location_label">Colombia</span>
+                    </a>
+                    <div class="ax-location_modal">
+                        <div class="ax-location_modal-content">
+                            <div class="logo__modal">
+                                <img src="/Portals/mirringo/Skins/Mirringo/img/Logo-miringo-modal.svg" title="logo modal" alt="logo modal"/>
+                            </div>
+                            <a href="javascript:void(0);" class="ax-location_modal-close">
+                                <img src="/Portals/mirringo/Skins/Mirringo/img/cerrar-modal.svg"/>
+                            </a>
+                            <div class="modal__image">
+                                <img src="/Portals/mirringo/Skins/Mirringo/img/gato-mirringo-modal.png"/>
+                            </div>
+                            <h2>Para comenzar, selecciona tu ubicación</h2>
+                            <div class="ax-location_modal-paises">
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-co" data-cookie="colombia">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/bandera-colombia.svg" alt="Colombia">
+                                        <p>Colombia</p>
+                                    </a>
+                                </div>
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-pa" data-cookie="panama">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/bandera-panama.svg" alt="Panamá">
+                                        <p>Panamá</p>
+                                    </a>
+                                </div>
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-rd" data-cookie="republicadominicana">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/bandera-republica-dominicana.svg" alt="Republica Dominicana">
+                                        <p>República Dominicana</p>
+                                    </a>
+                                </div>
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-gt" data-cookie="guatemala">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/bandera-guatemala.svg" alt="Guatemala">
+                                        <p>Guatemala</p>
+                                    </a>
+                                </div>
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-cr" data-cookie="costarica">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/bandera-costa-rica.svg" alt="Costa Rica">
+                                        <p>Costa Rica</p>
+                                    </a>
+                                </div>
+                                <!-- <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-pr" data-cookie="puerto rico">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/puerto-rico.png" alt="Puerto Rico">
+                                        <p>Puerto Rico</p>
+                                    </a>
+                                </div>
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-vn" data-cookie="venezuela">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/venezuela.png" alt="Venezuela">
+                                        <p>Venezuela</p>
+                                    </a>
+                                </div>
+                                <div class="ax-location_modal-item">
+                                    <a href="javascript:void(0);" class="location-ec" data-cookie="ecuador">
+                                        <img src="/Portals/mirringo/Skins/Mirringo/img/ecuador.png" alt="Ecuador">
+                                        <p>Ecuador</p>
+                                    </a>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <span id="dnn_copy_lblCopyright" class="SkinObject">© 2026 Todos los derechos reservados </span>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    //Redirecciona si no existe la página
+    if( $('body:not(.dnnEditState) .redirect').length > 0 ){
+        window.location.href = "/";
+    }
+
+    $('.ax-location_button').click(function(){
+        $('.ax-location_modal').show('slow');
+        $('body').css('overflow', 'hidden')
+    })
+    $('.ax-location_modal-close').click(function(){
+        $('.ax-location_modal').hide('slow');
+        $('body').css('overflow', 'initial')
+    })
+    
+    $('body, html').css('opacity', '0');
+
+    const mapaPaises = {
+      'CO': 'colombia',
+      'PA': 'panama',
+      'CR': 'costarica',
+      'GT': 'guatemala',
+      'RD': 'republicadominicana'
+    };
+
+    function getCookie(name) {
+      const match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+      return match ? decodeURIComponent(match[1]) : null;
+    }
+
+    let valor = getCookie('pais');
+
+    function procesarPais() {
+        let valor = getCookie('pais');
+
+        if (valor) {
+            const valorUpper = valor.toUpperCase();
+            if (mapaPaises[valorUpper]) {
+                valor = mapaPaises[valorUpper];
+                document.cookie = 'pais=' + valor + ';path=/;max-age=86400;SameSite=Lax';
+                location.reload();
+                return;
+            }
+            actualizarEtiquetaPais(valor);
+            $('body, html').css('opacity', '1');
+        } else {
+            $('body, html').css('opacity', '1');
+        }
+    }
+
+    procesarPais();
+    window.addEventListener('paisCookieCreada', procesarPais);
+
+    function actualizarEtiquetaPais(valor) {
+        const nombrePais = $('.ax-location_modal-item a[data-cookie="' + valor + '"]').find('p').text();
+        if (nombrePais) {
+            $('.ax-location_label').text(nombrePais);
+        }
+    }
+
+    $('.ax-location_modal-item a').click(function(){
+        const pais = $(this).attr('data-cookie');
+        document.cookie = 'pais=' + pais + ';path=/;max-age=86400;SameSite=Lax';
+
+        $('.ax-location_modal-paises').before('<h3>Para mostrarte contenido exclusivo de <b>' + $(this).find('p').text() + '</b> actualiza la página o espera 5 segundos y lo haremos automáticamente</h3><br><a href="javascript:location.reload();" class="btn">Actualizar</a>');
+        $('.ax-location_modal-paises, .ax-location_modal-content h2').remove();
+
+        setTimeout(() => location.reload(), 7000);
+    })
+
+    const params = new URLSearchParams(window.location.search);
+    const valorUtm = params.get('utm_campaign');
+
+    if (valorUtm) {
+        const valorUtmLower = valorUtm.toLowerCase();
+        const existeEnMapa = Object.values(mapaPaises).includes(valorUtmLower);
+
+        if (existeEnMapa && valorUtmLower !== valor) {
+            document.cookie = 'pais=' + valorUtmLower + ';path=/;max-age=86400;SameSite=Lax';
+            $('body, html').css('opacity', '0');
+            location.reload();
+        }
+    }
+
+    if (valor && Object.values(mapaPaises).includes(valor.toLowerCase())) {
+        const clasePais = 'ID' + valor.charAt(0).toUpperCase() + valor.slice(1);
+        $('a[href]').addClass(clasePais);
+    } else {
+        $('a[href]').addClass('IDColombia');
+    }
+</script>
+
+<style>
+body:not(.dnnEditState) .redirect {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    background: #fff;
+    font-size: 0;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.ax-footer_copy .row {
+    align-items: flex-end;
+}
+
+.ax-location {
+    position: relative;
+    margin: 5px 0;
+    margin-right: 30px;
+}
+
+.ax-location_button,
+.ax-location_button:visited {
+    display: flex;
+    color: #fff;
+    font-size: 16px;
+    align-items: baseline;
+}
+
+.ax-location_button:hover,
+.ax-location_button:focus {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.ax-location_button svg {
+    width: 15px;
+    margin-right: 5px;
+}
+
+.ax-location_modal {
+    position: fixed;
+    display: none;
+    width: 100% !important;
+    height: 100%;
+    background: white;
+    top: 0;
+    left: 0;
+    z-index: 9;
+    overflow-y: auto;
+}
+
+.ax-location_modal-content {
+    position: relative;
+    display: flex;
+    width: 100%;
+    min-height: 100%;
+    padding: 70px 20px 40px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.ax-location_modal-close,
+.ax-location_modal-close:visited {
+    box-shadow: 0px 2px 4px -2px rgba(16, 24, 40, 0.1), 0px 4px 6px -1px rgba(16, 24, 40, 0.1);
+    position: absolute;
+    display: flex;
+    width: 55px;
+    height: 55px;
+    background: #fff;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    top: 20px;
+    right: 20px;
+    border: 1px solid transparent;
+}
+
+.ax-location_modal-close:hover {
+    border: 1px solid #000;
+}
+
+.ax-location_modal-close svg {
+    width: 13px;
+    fill: #fff;
+}
+
+.ax-location_modal-content h2 {
+    color: #000;
+    font-family: 'vagroundlight';
+    font-size: 30px;
+    line-height: 35px;
+}
+
+.ax-location_modal-content h3 {
+    width: 600px;
+    max-width: 80%;
+    color: #000000;
+    font-size: 25px;
+    line-height: 35px;
+    text-align: center;
+}
+
+.ax-location_modal-content .btn {
+    background: #7f2347;
+}
+
+.ax-location_modal-content .btn:hover {
+    background: transparent;
+    color: #7f2347;
+    border: 1px solid #7f2347;
+}
+
+.ax-location_modal-paises {
+    display: flex;
+    width: 800px;
+    max-width: 80%;
+    margin: 25px auto 0;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ax-location_modal-item {
+    width: calc(17% - 15px)
+}
+
+@media (max-width: 991px){
+    .ax-location_modal-item {
+        width: 20%;
+    }
+}
+
+@media (max-width: 767px){
+    .ax-location_modal-item {
+        width: 30%;
+    }
+
+    .ax-location_modal-content h2 {
+        font-size: 20px;
+        line-height: 25px;
+    }
+}
+
+@media (max-width: 480px){
+    .ax-location_modal-item {
+        width: 55%;
+    }
+}
+
+.ax-location_modal-item a {
+    color: #000;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0 10px 0;
+    box-shadow: 0px 2px 4px -2px rgba(16, 24, 40, 0.1), 0px 4px 6px -1px rgba(16, 24, 40, 0.1);
+    border-radius: 12px;
+    background: #FAFAFA;
+    border: 2px solid transparent;
+}
+
+.ax-location_modal-item a:hover {
+    border: 2px solid #777777;
+    color: #000;
+}
+
+.ax-location_modal-item img {
+    display: block;
+    max-width: 100px;
+    width: 90px;
+    margin-bottom: 15px;
+}
+
+.ax-location_modal-item p {
+    margin: auto 0;
+    font-size: 18px;
+    line-height: 18px;
+    text-align: center;
+}
+
+.logo__modal {
+    left: 50%;  
+    position: absolute;
+    top: 7%;
+    transform: translateX(-50%);
+    width: 180px;
+    z-index: 2;
+}
+
+.modal__image {
+    border: 2px solid #000;
+    border-radius: 50%;
+    height: 120px;
+    margin: 45px 0 20px 0;
+    padding: 10px;
+    width: 120px;
+}
+
+.modal__image img{
+    border-radius: 50%;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    max-width: 100%
+}
+
+@media(min-width: 768px){
+
+    .logo__modal {
+        left: 7%;
+        transform: none;
+    }
+
+    .modal__image {
+        height: 230px;
+        margin: 0 0 20px 0;
+        padding: 15px;
+        width: 230px;
+    }
+
+}
+</style>
+</div>
+        <input name="ScrollTop" type="hidden" id="ScrollTop" />
+        <input name="__dnnVariable" type="hidden" id="__dnnVariable" autocomplete="off" value="`{`trackLinks`:`false`,`__scdoff`:`1`,`sf_siteRoot`:`/`,`sf_tabId`:`4282`,`evoq_TabId`:`4282`,`evoq_PageLanguage`:`es-ES`,`evoq_ContentItemId`:`-1`,`evoq_UrlReferrer`:`https://www.google.com/`,`evoq_UrlPath`:`https%3A%2F%2Fwww.mirringo.com.co%2Factualidad-gatuna%2F-que-sabe-un-gato-sobre-sus-duenos`,`evoq_UrlQuery`:`%3FTabId%3D4282%26language%3Des-ES`,`evoq_ContentItemReferrer`:`-1`,`evoq_PersonalizedUrlReferrer`:`-1`,`evoq_DisableAnalytics`:`False`}" />
+        <input name="__RequestVerificationToken" type="hidden" value="bwMtU7c_CJFx44-Ut2sv2RIrTq-2QKixAQoLgkJeeyWVDJp8CDjxCfxn-cZ2uu3I9eEEyQ2" /><script src="/Portals/_default/Skins/Grupobios/js/bootstrap.min.js?cdv=651" type="text/javascript"></script><script src="/Portals/_default/Skins/Grupobios/js/fontawesome-all.js?cdv=651" type="text/javascript"></script>
+    </form>
+    <!--CDF(Javascript|/js/dnncore.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Javascript|/js/dnn.modalpopup.js?cdv=651|DnnBodyProvider|50)--><!--CDF(Css|/Resources/Shared/stylesheets/dnndefault/7.0.0/default.css?cdv=651|DnnPageHeaderProvider|5)--><!--CDF(Javascript|/DesktopModules/DNNCorp/StructuredContentVisualizer/ClientScripts/VisualizerList.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Javascript|/DesktopModules/DNNCorp/StructuredContentVisualizer/ClientScripts/VisualizerList.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Javascript|/DesktopModules/DNNCorp/StructuredContentVisualizer/ClientScripts/VisualizerList.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Javascript|/DesktopModules/DNNCorp/StructuredContentVisualizer/ClientScripts/VisualizerList.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Javascript|/DesktopModules/DNNCorp/StructuredContentVisualizer/ClientScripts/VisualizerList.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Portals/mirringo/containers/mirringo/container.css?cdv=651|DnnPageHeaderProvider|25)--><!--CDF(Css|/Resources/Search/SearchSkinObjectPreview.css?cdv=651|DnnPageHeaderProvider|10)--><!--CDF(Javascript|/Resources/Search/SearchSkinObjectPreview.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/6a1ac34c-91fe-405f-a8e7-e90946d613df?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Javascript|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/a5eab61e-19b6-48cb-a853-3b46ad72bc61?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/730e7647-1575-4a97-88ff-e2710f64aa79?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/32f0ee9d-e5f1-41a4-9858-eb9a9d7ca251?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Javascript|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/ccefb54e-a773-46da-9b57-c9f9b642804f?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/1d5a7847-1ee9-4ef4-865a-7037ff1cadd0?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Javascript|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/3d4dc590-ab8a-418b-90cd-5279c18c2e10?cdv=651|DnnBodyProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/1eda507c-cecd-453f-a578-abbedf7b2546?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/6e784174-72f4-44fe-a4ed-b5662b509f4c?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/3d6e7419-eed8-41d4-b7d4-4b0d2f87f31c?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/bad05cfa-9181-40ce-b133-0361fa2ce6da?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Css|https://dnnapi.com/content/assets/053dfddf-6376-439a-904f-a52f840675bb/visualizers/82712639-aa46-4652-ae52-722ab37bc435?cdv=651|DnnPageHeaderProvider|100)--><!--CDF(Javascript|/js/dnn.js?cdv=651|DnnBodyProvider|12)--><!--CDF(Javascript|/js/dnn.servicesframework.js?cdv=651|DnnBodyProvider|100)--><!--CDF(Javascript|/Resources/libraries/jQuery/03_07_01/jquery.js?cdv=651|DnnPageHeaderProvider|5)--><!--CDF(Javascript|/Resources/libraries/jQuery-Migrate/03_04_01/jquery-migrate.js?cdv=651|DnnPageHeaderProvider|6)--><!--CDF(Javascript|/Resources/libraries/jQuery-UI/01_13_03/jquery-ui.min.js?cdv=651|DnnPageHeaderProvider|10)-->
+    
+</body>
+</html>
